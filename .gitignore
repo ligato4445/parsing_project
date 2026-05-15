@@ -1,0 +1,18 @@
+# Maven / build
+target/
+out/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Local database
+search_index.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# OS / temp
+.DS_Store
+Thumbs.db
+*.log
